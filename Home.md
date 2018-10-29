@@ -19,16 +19,16 @@ In _main.cpp_ file
 `int main()`
 `{`
 
-    `map<string,string> m;`
+    map<string,string> m;
 
-    `m["a"] = 12.5;`
+    m["a"] = 12.5;
 
-    `m["bb"] = 15;`
+    m["bb"] = 15;
 
-    `m["CC"] = 144;`
+    m["CC"] = 144;
 
-    `ExpressionTree ex;`
-    `ex.setExpression("a+b*c");`
-    `ex.getValue(m); //this function will return to 12.5 + 15*144`
-    `return 0;`
+    ExpressionTree ex;
+    ex.setExpression("a+b*c");
+    ex.getValue(m); //this function will return to 12.5 + 15*144
+    return 0;
 `}`
